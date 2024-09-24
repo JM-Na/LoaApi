@@ -1,7 +1,5 @@
 package jmna.loaapi.feign.client.characters;
 
-import jmna.loaapi.feign.client.news.NewsClient;
-import jmna.loaapi.feign.client.news.NewsNotices;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
