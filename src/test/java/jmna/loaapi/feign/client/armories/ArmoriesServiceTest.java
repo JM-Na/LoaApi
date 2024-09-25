@@ -1,6 +1,5 @@
 package jmna.loaapi.feign.client.armories;
 
-import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -8,7 +7,6 @@ import org.springframework.boot.test.context.SpringBootTest;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest
 class ArmoriesServiceTest {
@@ -77,5 +75,32 @@ class ArmoriesServiceTest {
         System.out.println("armoriesGems = " + armoriesGems);
 
         assertThat(armoriesGems).isNotNull();
+    }
+
+    @Test
+    void getArmoriesColosseums() {
+        ArmoriesColosseums armoriesColosseums = armoriesService.getArmoriesColosseums("레게머리뿌뿌뿡");
+
+        System.out.println("armoriesColosseums = " + armoriesColosseums);
+
+        assertThat(armoriesColosseums).isNotNull();
+    }
+
+    @Test
+    void getArmoriesCollectibles() {
+        List<ArmoriesCollectibles> armoriesCollectibles = armoriesService.getArmoriesCollectibles("레게머리뿌뿌뿡");
+
+        System.out.println("armoriesCollectibles = " + armoriesCollectibles);
+
+        assertThat(armoriesCollectibles).isNotNull();
+    }
+
+    @Test
+    void getArmoriesArkPassive() {
+        ArmoriesArkPassive armoriesArkPassive = armoriesService.getArmoriesArkPassive("레게머리뿌뿌뿡");
+
+        System.out.println("armoriesArkPassive = " + armoriesArkPassive);
+
+        assertThat(armoriesArkPassive).isNotNull();
     }
 }

@@ -10,8 +10,6 @@ import java.util.List;
 @FeignClient(name = "ArmoriesClient", url = "${smilegate.url}" + "/armories/characters")
 public interface ArmoriesClient {
 
-    //TODO 장비 관련 API 용 FeignClient 개발
-
     //    @GetMapping("/{characterName}")
     @GetMapping("/{characterName}/profiles")
     ArmoriesProfiles getArmoriesProfiles(@PathVariable String characterName);
@@ -33,7 +31,13 @@ public interface ArmoriesClient {
 
     @GetMapping("/{characterName}/gems")
     ArmoriesGems getArmorGems(@PathVariable String characterName);
-//    @GetMapping("/{characterName}/colosseums")
-//    @GetMapping("/{characterName}/collectibles")
-//    @GetMapping("/{characterName}//arkpassive")
+
+    @GetMapping("/{characterName}/colosseums")
+    ArmoriesColosseums getArmoriesColosseums(@PathVariable String characterName);
+
+    @GetMapping("/{characterName}/collectibles")
+    List<ArmoriesCollectibles> getArmoriesCollectibles(@PathVariable String characterName);
+
+    @GetMapping("/{characterName}//arkpassive")
+    ArmoriesArkPassive getArmoriesArkPassive(@PathVariable String characterName);
 }

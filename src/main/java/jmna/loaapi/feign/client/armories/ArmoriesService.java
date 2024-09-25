@@ -39,4 +39,16 @@ public class ArmoriesService {
     public ArmoriesGems getArmoriesGems(String characterName) {
         return armoriesClient.getArmorGems(characterName);
     }
+
+    public ArmoriesColosseums getArmoriesColosseums(String characterName) {
+        return armoriesClient.getArmoriesColosseums(characterName);
+    }
+
+    public List<ArmoriesCollectibles> getArmoriesCollectibles(String characterName) {
+        return armoriesClient.getArmoriesCollectibles(characterName);
+    }
+
+    public ArmoriesArkPassive getArmoriesArkPassive(String characterName) {
+        return armoriesClient.getArmoriesArkPassive(characterName);
+    }
 }
