@@ -1,0 +1,14 @@
+package jmna.loaapi.feign.client.auctions;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Data;
+
+@Data
+public class Tripod {
+    @JsonProperty("Value")
+    private Integer value;
+    @JsonProperty("Text")
+    private String text;
+    @JsonProperty("IsGem")
+    private Boolean isGem;
+}
