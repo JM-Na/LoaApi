@@ -1,7 +1,9 @@
 package jmna.loaapi.feign.client.gamecontents;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Data;
 
+@Data
 public class Raid {
     @JsonProperty("Name")
     private String name;
