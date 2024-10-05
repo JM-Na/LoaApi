@@ -1,0 +1,20 @@
+package jmna.loaapi.feign.client.markets;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import jmna.loaapi.feign.client.markets.options.Category;
+import lombok.Data;
+
+import java.util.List;
+
+@Data
+public class MarketsOptions {
+
+    @JsonProperty("Categories")
+    private List<Category> categories;
+    @JsonProperty("ItemGrades")
+    private List<String> itemGrades;
+    @JsonProperty("ItemTiers")
+    private List<Integer> itemTiers;
+    @JsonProperty("Classes")
+    private List<String> classes;
+}

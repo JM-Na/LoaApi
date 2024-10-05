@@ -5,7 +5,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 import java.util.List;
 
-@FeignClient(name = "GameContentClient", url = "${smilegate.url}" + "/gamecontents")
+@FeignClient(name = "GameContentsClient", url = "${smilegate.url}" + "/gamecontents")
 public interface GameContentsClient {
 
     @GetMapping("/challenge-abyss-dungeons")
