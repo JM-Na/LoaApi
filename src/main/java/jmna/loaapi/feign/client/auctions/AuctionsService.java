@@ -1,5 +1,6 @@
 package jmna.loaapi.feign.client.auctions;
 
+import jmna.loaapi.feign.client.auctions.items.request.RequestAuctionItems;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -14,5 +15,9 @@ public class AuctionsService {
 
     public AuctionOptions getAuctionOptions() {
         return auctionsClient.getAuctionOptions();
+    }
+
+    public AuctionItems getAuctionItems(RequestAuctionItems requestAuctionItems) {
+        return auctionsClient.getAuctionItems(requestAuctionItems);
     }
 }

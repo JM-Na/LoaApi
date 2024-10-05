@@ -1,14 +1,10 @@
-package jmna.loaapi.feign.client.auctions;
+package jmna.loaapi.feign.client.auctions.options;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 
-import java.util.List;
-
 @Data
-public class Category {
-    @JsonProperty("Subs")
-    private List<Sub> subs;
+public class Sub {
     @JsonProperty("Code")
     private Integer code;
     @JsonProperty("CodeName")

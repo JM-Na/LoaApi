@@ -1,4 +1,4 @@
-package jmna.loaapi.feign.client.auctions;
+package jmna.loaapi.feign.client.auctions.options;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
