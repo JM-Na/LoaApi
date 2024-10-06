@@ -2,7 +2,7 @@ package jmna.loaapi.feign.client.armories;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jmna.loaapi.feign.client.armories.skill.Rune;
-import jmna.loaapi.feign.client.armories.skill.Tripods;
+import jmna.loaapi.feign.client.armories.skill.Tripod;
 import lombok.Builder;
 import lombok.Data;
 
@@ -10,7 +10,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesCombatSkills {
+public class ArmoryCombatSkill {
     @JsonProperty("Name")
     private String name;
 
@@ -27,7 +27,7 @@ public class ArmoriesCombatSkills {
     private Integer skillType;
 
     @JsonProperty("Tripods")
-    private List<Tripods> tripods;
+    private List<Tripod> tripods;
 
     @JsonProperty("Rune")
     private Rune rune;

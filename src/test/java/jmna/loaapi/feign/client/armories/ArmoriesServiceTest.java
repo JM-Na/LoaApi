@@ -16,91 +16,91 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesProfiles() {
-        ArmoriesProfiles armoriesProfiles = armoriesService.getArmoriesProfiles("레게머리뿌뿌뿡");
+        ArmoryProfiles armoryProfiles = armoriesService.getArmoriesProfiles("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesProfiles = " + armoriesProfiles);
+        System.out.println("armoriesProfiles = " + armoryProfiles);
 
-        assertThat(armoriesProfiles).isNotNull();
+        assertThat(armoryProfiles).isNotNull();
     }
 
     @Test
     void getArmoriesEquipment() {
-        List<ArmoriesEquipment> armoriesEquipments = armoriesService.getArmoriesEquipment("레게머리뿌뿌뿡");
+        List<ArmoryEquipment> armoryEquipments = armoriesService.getArmoriesEquipment("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesEquipments = " + armoriesEquipments);
+        System.out.println("armoriesEquipments = " + armoryEquipments);
 
-        assertThat(armoriesEquipments).isNotNull();
+        assertThat(armoryEquipments).isNotNull();
     }
 
     @Test
     void getArmoriesAvatar() {
-        List<ArmoriesAvatars> armoriesAvatars = armoriesService.getArmoriesAvatars("레게머리뿌뿌뿡");
+        List<ArmoryAvatar> armoryAvatars = armoriesService.getArmoriesAvatars("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesAvatars = " + armoriesAvatars);
+        System.out.println("armoriesAvatars = " + armoryAvatars);
 
-        assertThat(armoriesAvatars).isNotNull();
+        assertThat(armoryAvatars).isNotNull();
     }
 
     @Test
     void getArmoriesCombatSkills() {
-        List<ArmoriesCombatSkills> armoriesCombatSkills = armoriesService.getArmoriesCombatSkills("레게머리뿌뿌뿡");
+        List<ArmoryCombatSkill> armoryCombatSkills = armoriesService.getArmoriesCombatSkills("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesCombatSkills = " + armoriesCombatSkills);
+        System.out.println("armoriesCombatSkills = " + armoryCombatSkills);
 
-        assertThat(armoriesCombatSkills).isNotNull();
+        assertThat(armoryCombatSkills).isNotNull();
     }
 
     @Test
     void getArmoriesEngravings() {
-        ArmoriesEngravings armoriesEngravings = armoriesService.getArmoriesEngravings("레게머리뿌뿌뿡");
+        ArmoryEngravings armoryEngravings = armoriesService.getArmoriesEngravings("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesEngravings = " + armoriesEngravings);
+        System.out.println("armoriesEngravings = " + armoryEngravings);
 
-        assertThat(armoriesEngravings).isNotNull();
+        assertThat(armoryEngravings).isNotNull();
     }
 
     @Test
     void getArmoriesCards() {
-        ArmoriesCards armoriesCards = armoriesService.getArmoriesCards("레게머리뿌뿌뿡");
+        ArmoryCards armoryCards = armoriesService.getArmoriesCards("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesCards = " + armoriesCards);
+        System.out.println("armoriesCards = " + armoryCards);
 
-        assertThat(armoriesCards).isNotNull();
+        assertThat(armoryCards).isNotNull();
     }
 
     @Test
     void getArmoriesGems() {
-        ArmoriesGems armoriesGems = armoriesService.getArmoriesGems("레게머리뿌뿌뿡");
+        ArmoryGems armoryGems = armoriesService.getArmoriesGems("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesGems = " + armoriesGems);
+        System.out.println("armoriesGems = " + armoryGems);
 
-        assertThat(armoriesGems).isNotNull();
+        assertThat(armoryGems).isNotNull();
     }
 
     @Test
     void getArmoriesColosseums() {
-        ArmoriesColosseums armoriesColosseums = armoriesService.getArmoriesColosseums("레게머리뿌뿌뿡");
+        ArmoryColosseums armoryColosseums = armoriesService.getArmoriesColosseums("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesColosseums = " + armoriesColosseums);
+        System.out.println("armoriesColosseums = " + armoryColosseums);
 
-        assertThat(armoriesColosseums).isNotNull();
+        assertThat(armoryColosseums).isNotNull();
     }
 
     @Test
     void getArmoriesCollectibles() {
-        List<ArmoriesCollectibles> armoriesCollectibles = armoriesService.getArmoriesCollectibles("레게머리뿌뿌뿡");
+        List<ArmoryCollectible> armoryCollectibles = armoriesService.getArmoriesCollectibles("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesCollectibles = " + armoriesCollectibles);
+        System.out.println("armoriesCollectibles = " + armoryCollectibles);
 
-        assertThat(armoriesCollectibles).isNotNull();
+        assertThat(armoryCollectibles).isNotNull();
     }
 
     @Test
     void getArmoriesArkPassive() {
-        ArmoriesArkPassive armoriesArkPassive = armoriesService.getArmoriesArkPassive("레게머리뿌뿌뿡");
+        ArmoryArkPassive armoryArkPassive = armoriesService.getArmoriesArkPassive("레게머리뿌뿌뿡");
 
-        System.out.println("armoriesArkPassive = " + armoriesArkPassive);
+        System.out.println("armoriesArkPassive = " + armoryArkPassive);
 
-        assertThat(armoriesArkPassive).isNotNull();
+        assertThat(armoryArkPassive).isNotNull();
     }
 }

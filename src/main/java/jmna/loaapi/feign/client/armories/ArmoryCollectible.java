@@ -9,7 +9,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesCollectibles {
+public class ArmoryCollectible {
 
     @JsonProperty("Type")
     private String type;

@@ -7,9 +7,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 
 import java.util.List;
 
-@FeignClient(name = "CharactersClient" + "/characters", url = "${smilegate.url}")
-public interface CharactersClient {
+@FeignClient(name = "CharacterClient" + "/characters", url = "${smilegate.url}")
+public interface CharacterClient {
 
     @RequestMapping("{characterName}/siblings")
-    List<Characters> getCharacters(@PathVariable("characterName") String characterName);
+    List<Character> getCharacter(@PathVariable("characterName") String characterName);
 }

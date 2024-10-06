@@ -7,21 +7,21 @@ import java.util.List;
 @Service
 public class GameContentsService {
 
-    private final GameContentsClient gameContentsClient;
+    private final GameContentClient gameContentClient;
 
-    public GameContentsService(GameContentsClient gameContentsClient) {
-        this.gameContentsClient = gameContentsClient;
+    public GameContentsService(GameContentClient gameContentClient) {
+        this.gameContentClient = gameContentClient;
     }
 
     public List<ChallengeAbyssDungeon> getChallengeAbyssDungeon() {
-        return gameContentsClient.getChallengeAbyssDungeon();
+        return gameContentClient.getChallengeAbyssDungeon();
     }
 
     public ChallengeGuardianRaid getChallengeGuardianRaid() {
-        return gameContentsClient.getChallengeGuardianRaid();
+        return gameContentClient.getChallengeGuardianRaid();
     }
 
     public List<GameContentsCalendar> getGameContentsCalendar() {
-        return gameContentsClient.getGameContentsCalendar();
+        return gameContentClient.getGameContentsCalendar();
     }
 }

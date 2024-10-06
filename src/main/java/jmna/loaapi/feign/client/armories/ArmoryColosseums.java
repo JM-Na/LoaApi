@@ -9,7 +9,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesColosseums {
+public class ArmoryColosseums {
     @JsonProperty("Rank")
     private Integer rank;
     @JsonProperty("PreRank")

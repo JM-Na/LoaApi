@@ -7,13 +7,13 @@ import java.util.List;
 @Service
 public class CharactersService {
 
-    private final CharactersClient charactersClient;
+    private final CharacterClient characterClient;
 
-    public CharactersService(CharactersClient charactersClient) {
-        this.charactersClient = charactersClient;
+    public CharactersService(CharacterClient characterClient) {
+        this.characterClient = characterClient;
     }
 
-    public List<Characters> getCharacters(String characterName) {
-        return charactersClient.getCharacters(characterName);
+    public List<Character> getCharacters(String characterName) {
+        return characterClient.getCharacter(characterName);
     }
 }

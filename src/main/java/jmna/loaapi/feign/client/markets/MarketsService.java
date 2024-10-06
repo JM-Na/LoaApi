@@ -1,6 +1,6 @@
 package jmna.loaapi.feign.client.markets;
 
-import jmna.loaapi.feign.client.markets.items.RequestMarketsItems;
+import jmna.loaapi.feign.client.markets.items.RequestMarketItems;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -8,21 +8,21 @@ import java.util.List;
 @Service
 public class MarketsService {
 
-    private final  MarketsClient marketsClient;
+    private final MarketClient marketClient;
 
-    public MarketsService(MarketsClient marketsClient) {
-        this.marketsClient = marketsClient;
+    public MarketsService(MarketClient marketClient) {
+        this.marketClient = marketClient;
     }
 
-    public MarketsOptions getMarketsOptions() {
-        return marketsClient.getMarketsOptions();
+    public MarketOptions getMarketsOptions() {
+        return marketClient.getMarketOptions();
     }
 
-    public List<MarketsItemsByID> getMarketsItemsByID(Integer id) {
-        return marketsClient.getMarketsItemsByID(id);
+    public List<MarketItemsById> getMarketsItemsByID(Integer id) {
+        return marketClient.getMarketItemsById(id);
     }
 
-    public MarketsItems getMarketsItems(RequestMarketsItems requestMarketsItems) {
-        return marketsClient.getMarketItems(requestMarketsItems);
+    public MarketItems getMarketsItems(RequestMarketItems requestMarketItems) {
+        return marketClient.getMarketItems(requestMarketItems);
     }
 }

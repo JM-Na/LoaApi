@@ -7,7 +7,7 @@ import lombok.Data;
 import java.util.List;
 
 @Data
-public class MarketsItems {
+public class MarketItems {
     @JsonProperty("PageNo")
     private Integer pageNo;
     @JsonProperty("PageSize")

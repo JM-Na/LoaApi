@@ -1,11 +1,9 @@
 package jmna.loaapi.feign.client.armories.colosseums;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import lombok.Builder;
 import lombok.Data;
 
 @Data
-@Builder
 public class Competitive {
     @JsonProperty("Rank")
     private String rank;

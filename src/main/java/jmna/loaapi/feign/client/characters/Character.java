@@ -6,7 +6,7 @@ import lombok.Data;
 
 @Data
 @Builder
-public class Characters {
+public class Character {
 
     @JsonProperty("ServerName")
     private String serverName;

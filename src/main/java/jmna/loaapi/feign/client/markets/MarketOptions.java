@@ -7,7 +7,7 @@ import lombok.Data;
 import java.util.List;
 
 @Data
-public class MarketsOptions {
+public class MarketOptions {
 
     @JsonProperty("Categories")
     private List<Category> categories;

@@ -6,7 +6,7 @@ import lombok.Data;
 
 @Data
 @Builder
-public class ArmoriesAvatars {
+public class ArmoryEquipment {
 
     @JsonProperty("Type")
     private String type;
@@ -19,12 +19,6 @@ public class ArmoriesAvatars {
 
     @JsonProperty("Grade")
     private String grade;
-
-    @JsonProperty("IsSet")
-    private Boolean isSet;
-
-    @JsonProperty("IsInner")
-    private Boolean isInner;
 
     @JsonProperty("Tooltip")
     private String tooltip;

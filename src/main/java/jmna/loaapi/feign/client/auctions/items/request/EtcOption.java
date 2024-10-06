@@ -1,7 +1,9 @@
 package jmna.loaapi.feign.client.auctions.items.request;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Data;
 
+@Data
 public class EtcOption {
     @JsonProperty("FirstOption")
     private String firstOption;

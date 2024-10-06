@@ -10,7 +10,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesGems {
+public class ArmoryGems {
     @JsonProperty("Gems")
     private List<Gem> gems;
 

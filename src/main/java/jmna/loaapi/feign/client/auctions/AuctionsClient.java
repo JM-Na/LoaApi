@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 
-@FeignClient(name = "AuctionsClient", url = "${smilegate.url}" + "/auctions")
+@FeignClient(name = "AuctionClient", url = "${smilegate.url}" + "/auctions")
 public interface AuctionsClient {
 
     @GetMapping("/options")

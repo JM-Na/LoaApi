@@ -10,7 +10,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesArkPassive {
+public class ArmoryArkPassive {
     @JsonProperty("IsArkPassive")
     private Boolean isArkPassive;
     @JsonProperty("Points")

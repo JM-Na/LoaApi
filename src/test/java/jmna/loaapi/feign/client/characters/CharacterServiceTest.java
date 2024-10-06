@@ -7,7 +7,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
-class CharactersServiceTest {
+class CharacterServiceTest {
 
     @Autowired
     private CharactersService charactersService;
@@ -15,11 +15,11 @@ class CharactersServiceTest {
 
     @Test
     void characters() {
-        Characters characters = charactersService.getCharacters("레게머리뿌뿌뿡")
+        Character character = charactersService.getCharacters("레게머리뿌뿌뿡")
                 .get(0);
 
-        System.out.println("characters = " + characters);
+        System.out.println("characters = " + character);
 
-        assertThat(characters).isNotNull();
+        assertThat(character).isNotNull();
     }
 }

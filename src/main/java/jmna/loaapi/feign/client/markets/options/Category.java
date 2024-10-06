@@ -1,7 +1,6 @@
 package jmna.loaapi.feign.client.markets.options;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import jmna.loaapi.feign.client.markets.options.Sub;
 import lombok.Data;
 
 import java.util.List;

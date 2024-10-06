@@ -1,8 +1,8 @@
 package jmna.loaapi.feign.client.armories;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import jmna.loaapi.feign.client.armories.profiles.Stats;
-import jmna.loaapi.feign.client.armories.profiles.Tendencies;
+import jmna.loaapi.feign.client.armories.profiles.Stat;
+import jmna.loaapi.feign.client.armories.profiles.Tendency;
 import lombok.Builder;
 import lombok.Data;
 
@@ -10,7 +10,7 @@ import java.util.List;
 
 @Data
 @Builder
-public class ArmoriesProfiles {
+public class ArmoryProfiles {
 
     @JsonProperty("CharacterImage")
     private String characterImage;
@@ -43,10 +43,10 @@ public class ArmoriesProfiles {
     private Integer totalSkillPoint;
 
     @JsonProperty("Stats")
-    private List<Stats> stats;
+    private List<Stat> stats;
 
     @JsonProperty("Tendencies")
-    private List<Tendencies> tendencies;
+    private List<Tendency> tendencies;
 
     @JsonProperty("ServerName")
     private String serverName;

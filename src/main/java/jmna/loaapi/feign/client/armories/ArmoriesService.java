@@ -6,49 +6,49 @@ import java.util.List;
 
 @Service
 public class ArmoriesService {
-    private final ArmoriesClient armoriesClient;
+    private final ArmoryClient armoryClient;
 
-    public ArmoriesService(ArmoriesClient armoriesClient) {
-        this.armoriesClient = armoriesClient;
+    public ArmoriesService(ArmoryClient armoryClient) {
+        this.armoryClient = armoryClient;
     }
 
-    public ArmoriesProfiles getArmoriesProfiles(String characterName) {
-        return armoriesClient.getArmoriesProfiles(characterName);
+    public ArmoryProfiles getArmoriesProfiles(String characterName) {
+        return armoryClient.getArmoryProfiles(characterName);
     }
 
-    public List<ArmoriesEquipment> getArmoriesEquipment(String characterName) {
-        return armoriesClient.getArmoriesEquipment(characterName);
+    public List<ArmoryEquipment> getArmoriesEquipment(String characterName) {
+        return armoryClient.getArmoryEquipment(characterName);
     }
 
-    public List<ArmoriesAvatars> getArmoriesAvatars(String characterName) {
-        return armoriesClient.getArmoriesAvatar(characterName);
+    public List<ArmoryAvatar> getArmoriesAvatars(String characterName) {
+        return armoryClient.getArmoryAvatar(characterName);
     }
 
-    public List<ArmoriesCombatSkills> getArmoriesCombatSkills(String characterName) {
-        return armoriesClient.getArmoriesCombatSkills(characterName);
+    public List<ArmoryCombatSkill> getArmoriesCombatSkills(String characterName) {
+        return armoryClient.getArmoryCombatSkills(characterName);
     }
 
-    public ArmoriesEngravings getArmoriesEngravings(String characterName) {
-        return armoriesClient.getArmoriesEngravings(characterName);
+    public ArmoryEngravings getArmoriesEngravings(String characterName) {
+        return armoryClient.getArmoryEngravings(characterName);
     }
 
-    public ArmoriesCards getArmoriesCards(String characterName) {
-        return armoriesClient.getArmoriesCards(characterName);
+    public ArmoryCards getArmoriesCards(String characterName) {
+        return armoryClient.getArmoryCards(characterName);
     }
 
-    public ArmoriesGems getArmoriesGems(String characterName) {
-        return armoriesClient.getArmorGems(characterName);
+    public ArmoryGems getArmoriesGems(String characterName) {
+        return armoryClient.getArmoryGems(characterName);
     }
 
-    public ArmoriesColosseums getArmoriesColosseums(String characterName) {
-        return armoriesClient.getArmoriesColosseums(characterName);
+    public ArmoryColosseums getArmoriesColosseums(String characterName) {
+        return armoryClient.getArmoryColosseums(characterName);
     }
 
-    public List<ArmoriesCollectibles> getArmoriesCollectibles(String characterName) {
-        return armoriesClient.getArmoriesCollectibles(characterName);
+    public List<ArmoryCollectible> getArmoriesCollectibles(String characterName) {
+        return armoryClient.getArmoryCollectibles(characterName);
     }
 
-    public ArmoriesArkPassive getArmoriesArkPassive(String characterName) {
-        return armoriesClient.getArmoriesArkPassive(characterName);
+    public ArmoryArkPassive getArmoriesArkPassive(String characterName) {
+        return armoryClient.getArmoryArkPassive(characterName);
     }
 }
