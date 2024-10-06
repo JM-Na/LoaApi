@@ -1,7 +1,6 @@
 package jmna.loaapi.feign.client.news;
 
 
-import jmna.loaapi.feign.config.FeignClientConfiguration;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
