@@ -9,14 +9,14 @@ import org.springframework.boot.test.context.SpringBootTest;
 import java.util.List;
 
 @SpringBootTest
-class MarketsServicesTest {
+class MarketServiceTest {
 
     @Autowired
-    private MarketsService marketsService;
+    private MarketService marketService;
 
     @Test
     void getMarketsOptions() {
-        MarketOptions marketOptions = marketsService.getMarketsOptions();
+        MarketOptions marketOptions = marketService.getMarketsOptions();
 
         System.out.println("marketsOptions = " + marketOptions);
 
@@ -25,7 +25,7 @@ class MarketsServicesTest {
 
     @Test
     void getMarketsItemsByID() {
-        List<MarketItemsById> marketsItemByIDS = marketsService.getMarketsItemsByID(101061);
+        List<MarketItemsById> marketsItemByIDS = marketService.getMarketsItemsById(101061);
         //101061 회복약
         //101062 고급회복약
         //101063 정령의회복약
@@ -46,7 +46,7 @@ class MarketsServicesTest {
         requestMarketItems.setItemName(null);
         requestMarketItems.setSortCondition("ASC");
 
-        MarketItems marketItems = marketsService.getMarketsItems(requestMarketItems);
+        MarketItems marketItems = marketService.getMarketsItems(requestMarketItems);
 
         System.out.println("marketsItems = " + marketItems);
 

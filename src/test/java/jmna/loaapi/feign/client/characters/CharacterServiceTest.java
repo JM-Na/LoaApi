@@ -10,12 +10,12 @@ import static org.assertj.core.api.Assertions.assertThat;
 class CharacterServiceTest {
 
     @Autowired
-    private CharactersService charactersService;
+    private CharacterService characterService;
 
 
     @Test
     void characters() {
-        Character character = charactersService.getCharacters("레게머리뿌뿌뿡")
+        Character character = characterService.getCharacters("레게머리뿌뿌뿡")
                 .get(0);
 
         System.out.println("characters = " + character);

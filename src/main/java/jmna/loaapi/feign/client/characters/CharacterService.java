@@ -5,11 +5,11 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class CharactersService {
+public class CharacterService {
 
     private final CharacterClient characterClient;
 
-    public CharactersService(CharacterClient characterClient) {
+    public CharacterService(CharacterClient characterClient) {
         this.characterClient = characterClient;
     }
 

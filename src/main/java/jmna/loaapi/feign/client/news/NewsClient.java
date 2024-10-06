@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 import java.util.List;
 
-@FeignClient(name = "NewsClient", url = "${smilegate.url}" + "/news" ,configuration = FeignClientConfiguration.class)
+@FeignClient(name = "NewsClient", url = "${smilegate.url}" + "/news")
 public interface NewsClient {
 
     @GetMapping(value = "/notices")

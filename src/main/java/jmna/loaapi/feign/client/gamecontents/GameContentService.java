@@ -5,11 +5,11 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class GameContentsService {
+public class GameContentService {
 
     private final GameContentClient gameContentClient;
 
-    public GameContentsService(GameContentClient gameContentClient) {
+    public GameContentService(GameContentClient gameContentClient) {
         this.gameContentClient = gameContentClient;
     }
 

@@ -8,14 +8,14 @@ import org.springframework.boot.test.context.SpringBootTest;
 import java.util.List;
 
 @SpringBootTest
-class GameContentsServiceTest {
+class GameContentServiceTest {
 
     @Autowired
-    private GameContentsService gameContentsService;
+    private GameContentService gameContentService;
 
     @Test
     void getChallengeAbyssDungeon() {
-        List<ChallengeAbyssDungeon> challengeAbyssDungeon = gameContentsService.getChallengeAbyssDungeon();
+        List<ChallengeAbyssDungeon> challengeAbyssDungeon = gameContentService.getChallengeAbyssDungeon();
 
         System.out.println("challengeAbyssDungeon = " + challengeAbyssDungeon);
 
@@ -24,7 +24,7 @@ class GameContentsServiceTest {
 
     @Test
     void getChallengeGuardianRaid() {
-        ChallengeGuardianRaid challengeGuardianRaid = gameContentsService.getChallengeGuardianRaid();
+        ChallengeGuardianRaid challengeGuardianRaid = gameContentService.getChallengeGuardianRaid();
 
         System.out.println("challengeGuardianRaid = " + challengeGuardianRaid);
 
@@ -33,7 +33,7 @@ class GameContentsServiceTest {
 
     @Test
     void getGameContentCalendar() {
-        List<GameContentsCalendar> gameContentsCalendar = gameContentsService.getGameContentsCalendar();
+        List<GameContentsCalendar> gameContentsCalendar = gameContentService.getGameContentsCalendar();
 
         System.out.println("gameContentsCalendar = " + gameContentsCalendar);
 

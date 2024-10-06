@@ -6,11 +6,11 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class MarketsService {
+public class MarketService {
 
     private final MarketClient marketClient;
 
-    public MarketsService(MarketClient marketClient) {
+    public MarketService(MarketClient marketClient) {
         this.marketClient = marketClient;
     }
 
@@ -18,7 +18,7 @@ public class MarketsService {
         return marketClient.getMarketOptions();
     }
 
-    public List<MarketItemsById> getMarketsItemsByID(Integer id) {
+    public List<MarketItemsById> getMarketsItemsById(Integer id) {
         return marketClient.getMarketItemsById(id);
     }
 

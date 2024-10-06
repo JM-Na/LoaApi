@@ -7,14 +7,14 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class AuctionsServiceTest {
+class AuctionServiceTest {
 
     @Autowired
-    private AuctionsService auctionsService;
+    private AuctionService auctionService;
 
     @Test
     void getAuctionOptions() {
-        AuctionOptions auctionOptions = auctionsService.getAuctionOptions();
+        AuctionOptions auctionOptions = auctionService.getAuctionOptions();
 
         System.out.println("auctionOptions = " + auctionOptions);
 
@@ -28,7 +28,7 @@ class AuctionsServiceTest {
         requestAuctionItems.setItemTier(4);
         requestAuctionItems.setItemLevelMax(1800);
 
-        AuctionItems auctionItems = auctionsService.getAuctionItems(requestAuctionItems);
+        AuctionItems auctionItems = auctionService.getAuctionItems(requestAuctionItems);
 
         System.out.println("auctionItems = " + auctionItems);
 

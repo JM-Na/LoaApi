@@ -9,14 +9,14 @@ import java.util.List;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
-class ArmoriesServiceTest {
+class ArmoryServiceTest {
 
     @Autowired
-    private ArmoriesService armoriesService;
+    private ArmoryService armoryService;
 
     @Test
     void getArmoriesProfiles() {
-        ArmoryProfiles armoryProfiles = armoriesService.getArmoriesProfiles("레게머리뿌뿌뿡");
+        ArmoryProfiles armoryProfiles = armoryService.getArmoryProfiles("레게머리뿌뿌뿡");
 
         System.out.println("armoriesProfiles = " + armoryProfiles);
 
@@ -25,7 +25,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesEquipment() {
-        List<ArmoryEquipment> armoryEquipments = armoriesService.getArmoriesEquipment("레게머리뿌뿌뿡");
+        List<ArmoryEquipment> armoryEquipments = armoryService.getArmoryEquipment("레게머리뿌뿌뿡");
 
         System.out.println("armoriesEquipments = " + armoryEquipments);
 
@@ -34,7 +34,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesAvatar() {
-        List<ArmoryAvatar> armoryAvatars = armoriesService.getArmoriesAvatars("레게머리뿌뿌뿡");
+        List<ArmoryAvatar> armoryAvatars = armoryService.getArmoryAvatars("레게머리뿌뿌뿡");
 
         System.out.println("armoriesAvatars = " + armoryAvatars);
 
@@ -43,7 +43,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesCombatSkills() {
-        List<ArmoryCombatSkill> armoryCombatSkills = armoriesService.getArmoriesCombatSkills("레게머리뿌뿌뿡");
+        List<ArmoryCombatSkill> armoryCombatSkills = armoryService.getArmoryCombatSkills("레게머리뿌뿌뿡");
 
         System.out.println("armoriesCombatSkills = " + armoryCombatSkills);
 
@@ -52,7 +52,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesEngravings() {
-        ArmoryEngravings armoryEngravings = armoriesService.getArmoriesEngravings("레게머리뿌뿌뿡");
+        ArmoryEngravings armoryEngravings = armoryService.getArmoryEngravings("레게머리뿌뿌뿡");
 
         System.out.println("armoriesEngravings = " + armoryEngravings);
 
@@ -61,7 +61,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesCards() {
-        ArmoryCards armoryCards = armoriesService.getArmoriesCards("레게머리뿌뿌뿡");
+        ArmoryCards armoryCards = armoryService.getArmoryCards("레게머리뿌뿌뿡");
 
         System.out.println("armoriesCards = " + armoryCards);
 
@@ -70,7 +70,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesGems() {
-        ArmoryGems armoryGems = armoriesService.getArmoriesGems("레게머리뿌뿌뿡");
+        ArmoryGems armoryGems = armoryService.getArmoryGems("레게머리뿌뿌뿡");
 
         System.out.println("armoriesGems = " + armoryGems);
 
@@ -79,7 +79,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesColosseums() {
-        ArmoryColosseums armoryColosseums = armoriesService.getArmoriesColosseums("레게머리뿌뿌뿡");
+        ArmoryColosseums armoryColosseums = armoryService.getArmoryColosseums("레게머리뿌뿌뿡");
 
         System.out.println("armoriesColosseums = " + armoryColosseums);
 
@@ -88,7 +88,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesCollectibles() {
-        List<ArmoryCollectible> armoryCollectibles = armoriesService.getArmoriesCollectibles("레게머리뿌뿌뿡");
+        List<ArmoryCollectible> armoryCollectibles = armoryService.getArmoryCollectibles("레게머리뿌뿌뿡");
 
         System.out.println("armoriesCollectibles = " + armoryCollectibles);
 
@@ -97,7 +97,7 @@ class ArmoriesServiceTest {
 
     @Test
     void getArmoriesArkPassive() {
-        ArmoryArkPassive armoryArkPassive = armoriesService.getArmoriesArkPassive("레게머리뿌뿌뿡");
+        ArmoryArkPassive armoryArkPassive = armoryService.getArmoryArkPassive("레게머리뿌뿌뿡");
 
         System.out.println("armoriesArkPassive = " + armoryArkPassive);
 

@@ -4,20 +4,20 @@ import jmna.loaapi.feign.client.auctions.items.request.RequestAuctionItems;
 import org.springframework.stereotype.Service;
 
 @Service
-public class AuctionsService {
+public class AuctionService {
 
-    private final AuctionsClient auctionsClient;
+    private final AuctionClient auctionClient;
 
 
-    public AuctionsService(AuctionsClient auctionsClient) {
-        this.auctionsClient = auctionsClient;
+    public AuctionService(AuctionClient auctionClient) {
+        this.auctionClient = auctionClient;
     }
 
     public AuctionOptions getAuctionOptions() {
-        return auctionsClient.getAuctionOptions();
+        return auctionClient.getAuctionOptions();
     }
 
     public AuctionItems getAuctionItems(RequestAuctionItems requestAuctionItems) {
-        return auctionsClient.getAuctionItems(requestAuctionItems);
+        return auctionClient.getAuctionItems(requestAuctionItems);
     }
 }
